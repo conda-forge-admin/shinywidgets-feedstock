@@ -191,6 +191,3 @@ Feedstock Maintainers
 * [@daylinmorgan](https://github.com/daylinmorgan/)
 * [@schloerke](https://github.com/schloerke/)
 
-
-<!-- dummy commit to enable rerendering -->
-
